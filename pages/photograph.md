@@ -60,20 +60,52 @@ permalink: /photograph/
   <div class="card border-0 bg-transparent">
     {% include elements/figure.html image="/assets/image/photograph/cosplay/enoshima04.jpg"%}
   </div>
+  
   <div class="card border-0 bg-transparent">
-    {% include elements/figure.html image="https://bit.ly/4frfIRd" caption="Ikebukuro, with Sony A6100" %}
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa01.jpg" caption="Tokorozawa, with Sony A6100" %}
   </div> 
   <div class="card border-0 bg-transparent">
-    {% include elements/figure.html image="https://bit.ly/48LXfes"%}
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa02.jpg"%}
   </div>
   <div class="card border-0 bg-transparent">
-    {% include elements/figure.html image="https://bit.ly/4jarDoM"%}
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa03.jpg"%}
   </div>
   <div class="card border-0 bg-transparent">
-    {% include elements/figure.html image="https://bit.ly/3WCfGzv" caption="Tokyo Big Sight, with Sony A61003" %}
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa04.jpg" %}
   </div>
   <div class="card border-0 bg-transparent">
-    {% include elements/figure.html image="https://bit.ly/3WAhFV4" %}
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa05.jpg" %}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa06.jpg" %}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa07.jpg" %}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa08.jpg" %}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa09.jpg" %}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokorozawa10.jpg" %}
+  </div>
+
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokyobigsight01.jpeg" caption="Tokyo Big Sight, with Sony A61003" %}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokyobigsight02.jpeg"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokyobigsight03.jpeg"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokyobigsight04.jpeg"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/tokyobigsight05.jpeg"%}
   </div>
 
 </div>
