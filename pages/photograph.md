@@ -47,6 +47,34 @@ permalink: /photograph/
 </div>
 
 ## Cosplay
+##### 05/12/2026
+<div class="card-columns">
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120501.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120502.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120503.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120504.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120505.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120506.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120507.png"%}
+  </div>
+  <div class="card border-0 bg-transparent">
+    {% include elements/figure.html image="/assets/image/photograph/cosplay/2026120508.png"%}
+  </div>
+</div>
+
 <div class="card-columns">
   <div class="card border-0 bg-transparent">
     {% include elements/figure.html image="/assets/image/photograph/cosplay/enoshima02.jpg" caption="Enoshima, with Sony A6100" %}
